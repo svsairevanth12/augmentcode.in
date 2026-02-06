@@ -131,7 +131,7 @@ const nextConfig = {
       },
       {
         source: '/vsx',
-        destination: 'https://marketplace.visualstudio.com/_apis/public/gallery/publishers/augment/vsextensions/vscode-augment/latest/vspackage',
+        destination: 'https://marketplace.visualstudio.com/items?itemName=augment.vscode-augment',
         permanent: true,
       }
     ]
