@@ -12,6 +12,9 @@ const nextConfig = {
   // Optimize for Vercel free tier
   output: 'standalone',
 
+  // Turbopack configuration (Next.js 16+ default bundler)
+  turbopack: {},
+
   // Webpack optimizations for better chunk loading
   webpack: (config, { dev, isServer }) => {
     if (!dev && !isServer) {
